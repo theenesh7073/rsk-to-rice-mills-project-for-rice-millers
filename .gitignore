@@ -1,0 +1,21 @@
+# Environment variables (contains API keys - NEVER commit this)
+.env
+
+# Excel input/output files (data files)
+
+
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs
+*.log
+
+# Virtual environment
+venv/
+env/
+
+# VS Code settings (optional - remove this line if you want to share settings)
+.vscode/
